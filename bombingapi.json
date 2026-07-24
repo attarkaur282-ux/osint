@@ -1,0 +1,633 @@
+{
+  "apis": [
+    {
+      "id": 1,
+      "name": "Lenskart_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api-gateway.juno.lenskart.com/v3/customers/sendOtp",
+      "headers": {
+        "Content-Type": "application/json",
+        "X-API-Client": "mobilesite",
+        "X-Country-Code": "IN"
+      },
+      "data": "{\"phoneCode\":\"+91\",\"telephone\":\"{phone}\"}"
+    },
+    {
+      "id": 2,
+      "name": "Zomato_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://www.zomato.com/webroutes/auth/login",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"country_id\":1,\"phone\":\"{phone}\",\"verification_type\":\"sms\"}"
+    },
+    {
+      "id": 3,
+      "name": "Swiggy_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://www.swiggy.com/api/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 4,
+      "name": "PhonePe_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.phonepe.com/apis/identity/v1/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phoneNumber\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 5,
+      "name": "Meesho_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.meesho.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"country_code\":\"91\"}"
+    },
+    {
+      "id": 6,
+      "name": "Ola_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.olacabs.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 7,
+      "name": "Rapido_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.rapido.in/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 8,
+      "name": "Oyo_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.oyorooms.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 9,
+      "name": "MakeMyTrip_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.makemytrip.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 10,
+      "name": "Goibibo_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.goibibo.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 11,
+      "name": "BookMyShow_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.bookmyshow.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 12,
+      "name": "BigBasket_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.bigbasket.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 13,
+      "name": "Zepto_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.zepto.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 14,
+      "name": "Blinkit_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.blinkit.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 15,
+      "name": "Dunzo_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.dunzo.com/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 16,
+      "name": "Nykaa_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.nykaa.com/auth/v1/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"country\":\"IN\"}"
+    },
+    {
+      "id": 17,
+      "name": "Myntra_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.myntra.com/api/v1/auth/otp",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 18,
+      "name": "Paytm_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://accounts.paytm.com/v2/api/register",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"mobile\":\"{phone}\",\"email\":\"\",\"clientId\":\"paytm-web-secure\"}"
+    },
+    {
+      "id": 19,
+      "name": "Amazon_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://www.amazon.in/ap/register",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"mobileNumber\":\"{phone}\",\"countryCode\":\"91\"}"
+    },
+    {
+      "id": 20,
+      "name": "Uber_SMS",
+      "type": "sms",
+      "country": "in",
+      "method": "POST",
+      "url": "https://auth.uber.com/v1/signup",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"phone_number\":\"+91{phone}\",\"country_code\":\"IN\"}"
+    },
+    {
+      "id": 21,
+      "name": "Termii_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.termii.com/api/sms/otp/send/voice",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"api_key\":\"test\",\"phone_number\":\"+91{phone}\",\"pin_length\":6}"
+    },
+    {
+      "id": 22,
+      "name": "Plivo_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.plivo.com/v1/Account/test/Call/",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "data": "{\"from\":\"+123\",\"to\":\"+91{phone}\",\"answer_url\":\"https://test.com/code\"}"
+    },
+    {
+      "id": 23,
+      "name": "Twilio_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.twilio.com/2010-04-01/Accounts/test/Calls.json",
+      "headers": {
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      "data": "From=%2B123&To=%2B91{phone}&Url=http://demo.twilio.com/docs/voice.xml"
+    },
+    {
+      "id": 24,
+      "name": "EnableX_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.enablex.io/voice/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"from\":\"+123\",\"to\":\"+91{phone}\",\"play\":\"https://test.com/audio.wav\"}"
+    },
+    {
+      "id": 25,
+      "name": "Truecaller_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.truecaller.com/v1/verification/request",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"phone_number\":\"+91{phone}\",\"country_code\":\"IN\",\"method\":\"missed_call\"}"
+    },
+    {
+      "id": 26,
+      "name": "Sinch_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.sinch.com/v1/callouts",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":[\"+91{phone}\"],\"from\":\"+123\",\"say\":{\"text\":\"OTP\"}}"
+    },
+    {
+      "id": 27,
+      "name": "MessageBird_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.messagebird.com/v1/verify",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"phone\":\"+91{phone}\",\"method\":\"voice\"}"
+    },
+    {
+      "id": 28,
+      "name": "Telnyx_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.telnyx.com/v2/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\"}"
+    },
+    {
+      "id": 29,
+      "name": "Nexmo_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.nexmo.com/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":[{\"type\":\"phone\",\"number\":\"+91{phone}\"}],\"from\":{\"type\":\"phone\",\"number\":\"+123\"}}"
+    },
+    {
+      "id": 30,
+      "name": "Voxbone_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.voxbone.com/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"text\":\"OTP\"}"
+    },
+    {
+      "id": 31,
+      "name": "Vonage_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.vonage.com/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"message\":\"OTP\"}"
+    },
+    {
+      "id": 32,
+      "name": "Aircall_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.aircall.io/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"message\":\"OTP\"}"
+    },
+    {
+      "id": 33,
+      "name": "CloudTalk_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.cloudtalk.io/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"script\":\"OTP\"}"
+    },
+    {
+      "id": 34,
+      "name": "JustCall_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.justcall.io/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"call_type\":\"voice_otp\"}"
+    },
+    {
+      "id": 35,
+      "name": "CallHub_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.callhub.io/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"text\":\"OTP\"}"
+    },
+    {
+      "id": 36,
+      "name": "Knowlarity_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.knowlarity.com/v1/call/initiate",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"from\":\"+123\",\"to\":\"+91{phone}\",\"caller_id\":\"+123\"}"
+    },
+    {
+      "id": 37,
+      "name": "MyOperator_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.myoperator.io/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"caller_id\":\"+123\",\"flow\":\"ivr_otp\"}"
+    },
+    {
+      "id": 38,
+      "name": "Avaya_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.avaya.com/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"destination\":\"+91{phone}\",\"source\":\"+123\",\"message\":\"OTP\"}"
+    },
+    {
+      "id": 39,
+      "name": "Genesys_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.genesys.com/v1/voice/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"play_text\":\"OTP\"}"
+    },
+    {
+      "id": 40,
+      "name": "Cisco_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.cisco.com/v1/voice/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"prompt\":\"otp\"}"
+    },
+    {
+      "id": 41,
+      "name": "3CX_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.3cx.com/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"text\":\"OTP\"}"
+    },
+    {
+      "id": 42,
+      "name": "VoiceSpin_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.voicespin.com/v1/voice/call",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"from\":\"+123\",\"to\":\"+91{phone}\",\"audio_url\":\"https://test.com/audio.mp3\"}"
+    },
+    {
+      "id": 43,
+      "name": "Voximplant_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.voximplant.com/platform_api/StartConference/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"rule_name\":\"voice_otp\",\"callerid\":\"+123\",\"callee\":\"+91{phone}\"}"
+    },
+    {
+      "id": 44,
+      "name": "VoxConnect_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.voxconnect.com/v1/otp/voice",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"phone\":\"+91{phone}\",\"code\":\"123456\",\"language\":\"en\"}"
+    },
+    {
+      "id": 45,
+      "name": "AgentCall_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.agentcall.io/v1/voice/otp",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"message\":\"OTP\"}"
+    },
+    {
+      "id": 46,
+      "name": "Bandwidth_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.bandwidth.com/v2/accounts/test/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"from\":\"+123\",\"to\":\"+91{phone}\",\"applicationId\":\"test\"}"
+    },
+    {
+      "id": 47,
+      "name": "RingCentral_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://platform.ringcentral.com/restapi/v1.0/account/~/extension/~/call-out",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"from\":{\"phoneNumber\":\"+123\"},\"to\":{\"phoneNumber\":\"+91{phone}\"}}"
+    },
+    {
+      "id": 48,
+      "name": "SAP_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.sap.com/voice/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"otp\":\"123456\"}"
+    },
+    {
+      "id": 49,
+      "name": "Zoho_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.zoho.com/voice/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"language\":\"en\",\"otp\":\"123456\"}"
+    },
+    {
+      "id": 50,
+      "name": "Freshdesk_Voice",
+      "type": "call",
+      "country": "in",
+      "method": "POST",
+      "url": "https://api.freshdesk.com/voice/v1/calls",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer test"
+      },
+      "data": "{\"to\":\"+91{phone}\",\"from\":\"+123\",\"call_type\":\"otp\"}"
+    }
+  ]
+}

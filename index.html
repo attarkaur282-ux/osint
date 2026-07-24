@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 SATVIR BOMBER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- SPLASH SCREEN -->
+    <!-- ============================================ -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">🔥</div>
+            <h1 class="splash-title">SATVIR BOMBER</h1>
+            <p class="splash-sub">Premium Edition</p>
+            <div class="splash-loader">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- LOGIN SCREEN -->
+    <!-- ============================================ -->
+    <div id="login-screen" style="display:none;">
+        <div class="login-container">
+            <div class="login-box">
+                <div class="login-header">
+                    <span class="login-icon">🔥</span>
+                    <h2>SATVIR BOMBER</h2>
+                    <p>Login to continue</p>
+                </div>
+                <form id="login-form">
+                    <input type="email" id="login-email" placeholder="Email" required>
+                    <input type="password" id="login-password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+                <p class="register-link">Don't have account? <a href="#" onclick="showRegister()">Register</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- REGISTER SCREEN -->
+    <!-- ============================================ -->
+    <div id="register-screen" style="display:none;">
+        <div class="login-container">
+            <div class="login-box">
+                <div class="login-header">
+                    <span class="login-icon">🔥</span>
+                    <h2>SATVIR BOMBER</h2>
+                    <p>Create your account</p>
+                </div>
+                <form id="register-form">
+                    <input type="text" id="register-name" placeholder="Full Name" required>
+                    <input type="email" id="register-email" placeholder="Email" required>
+                    <input type="password" id="register-password" placeholder="Password" required>
+                    <button type="submit">Register</button>
+                </form>
+                <p class="register-link">Already have account? <a href="#" onclick="showLogin()">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- MAIN APP -->
+    <!-- ============================================ -->
+    <div id="main-app" style="display:none;">
+        
+        <!-- Header -->
+        <div class="app-header">
+            <div class="header-left">
+                <span class="menu-icon" onclick="toggleSidebar()">☰</span>
+                <span class="app-title">🔥 SATVIR</span>
+            </div>
+            <div class="header-right">
+                <span class="user-email" id="user-email">User</span>
+                <span class="logout-btn" onclick="logout()">🚪</span>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>🔥 SATVIR</h3>
+                <p id="sidebar-email">user@email.com</p>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active" onclick="showPage('dashboard')">📊 Dashboard</li>
+                <li onclick="showPage('search')">🔍 TG to Number</li>
+                <li onclick="showPage('bomb')">💣 Call & SMS</li>
+                <li onclick="showPage('lookup')">🌐 IP Lookup</li>
+                <li onclick="showPage('instagram')">📸 Instagram</li>
+                <li onclick="showPage('themes')">🎨 Themes</li>
+                <li id="admin-menu" style="display:none;" onclick="showPage('admin')">⚙️ Admin Panel</li>
+            </ul>
+        </div>
+
+        <!-- Content -->
+        <div class="app-content">
+
+            <!-- Dashboard -->
+            <div id="page-dashboard" class="page active">
+                <h2>📊 Dashboard</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📱</div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-sms">0</span>
+                            <span class="stat-label">SMS Sent</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📞</div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-call">0</span>
+                            <span class="stat-label">Calls Made</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👤</div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-users">0</span>
+                            <span class="stat-label">Users</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-info">
+                            <span class="stat-value" id="stat-speed">0</span>
+                            <span class="stat-label">Speed/sec</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="status-box">
+                    <h3>🟢 System Status</h3>
+                    <p>API: <span id="api-status">Connected</span></p>
+                    <p>Developer: <span>@notxsatvir</span></p>
+                </div>
+            </div>
+
+            <!-- Search Page -->
+            <div id="page-search" class="page">
+                <h2>🔍 TG to Number</h2>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Enter Telegram ID or Username">
+                    <button onclick="searchUser()">🔍 Search</button>
+                </div>
+                <div id="search-result" class="result-card" style="display:none;">
+                    <div id="result-content"></div>
+                </div>
+            </div>
+
+            <!-- Bomb Page -->
+            <div id="page-bomb" class="page">
+                <h2>💣 Call & SMS Bomber</h2>
+                <div class="bomb-box">
+                    <input type="text" id="bomb-phone" placeholder="Enter 10-digit phone number">
+                    <div class="bomb-mode">
+                        <button class="mode-btn active" data-mode="mix" onclick="setMode('mix')">🔥 Mix</button>
+                        <button class="mode-btn" data-mode="sms" onclick="setMode('sms')">💬 SMS</button>
+                        <button class="mode-btn" data-mode="call" onclick="setMode('call')">📞 Call</button>
+                    </div>
+                    <button id="bomb-btn" onclick="startBomb()">🚀 START BOMBING</button>
+                    <button id="stop-btn" onclick="stopBomb()" style="display:none;">⏹ STOP</button>
+                    <div class="bomb-stats">
+                        <span>SMS: <b id="bomb-sms">0</b></span>
+                        <span>Calls: <b id="bomb-call">0</b></span>
+                        <span>Total: <b id="bomb-total">0</b></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lookup Page -->
+            <div id="page-lookup" class="page">
+                <h2>🌐 IP Lookup</h2>
+                <div class="search-box">
+                    <input type="text" id="ip-input" placeholder="Enter IP Address">
+                    <button onclick="lookupIP()">🔍 Lookup</button>
+                </div>
+                <div id="ip-result" class="result-card" style="display:none;">
+                    <div id="ip-content"></div>
+                </div>
+            </div>
+
+            <!-- Instagram Page -->
+            <div id="page-instagram" class="page">
+                <h2>📸 Instagram Lookup</h2>
+                <div class="search-box">
+                    <input type="text" id="ig-input" placeholder="Enter Instagram Username">
+                    <button onclick="lookupIG()">🔍 Lookup</button>
+                </div>
+                <div id="ig-result" class="result-card" style="display:none;">
+                    <div id="ig-content"></div>
+                </div>
+            </div>
+
+            <!-- Themes Page -->
+            <div id="page-themes" class="page">
+                <h2>🎨 Select Theme</h2>
+                <div class="theme-grid">
+                    <div class="theme-card" data-theme="matrix" onclick="applyTheme('matrix')">
+                        <div class="theme-preview matrix-preview">🌿</div>
+                        <span>Matrix</span>
+                    </div>
+                    <div class="theme-card" data-theme="dark" onclick="applyTheme('dark')">
+                        <div class="theme-preview dark-preview">🌙</div>
+                        <span>Dark</span>
+                    </div>
+                    <div class="theme-card" data-theme="neon" onclick="applyTheme('neon')">
+                        <div class="theme-preview neon-preview">💜</div>
+                        <span>Neon</span>
+                    </div>
+                    <div class="theme-card" data-theme="cyber" onclick="applyTheme('cyber')">
+                        <div class="theme-preview cyber-preview">⚡</div>
+                        <span>Cyber</span>
+                    </div>
+                    <div class="theme-card" data-theme="hacker" onclick="applyTheme('hacker')">
+                        <div class="theme-preview hacker-preview">💀</div>
+                        <span>Hacker</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Page -->
+            <div id="page-admin" class="page">
+                <h2>⚙️ Admin Panel</h2>
+                <div class="admin-box">
+                    <h3>User Management</h3>
+                    <div class="admin-input-group">
+                        <input type="email" id="ban-email" placeholder="Enter email to ban/unban">
+                        <button onclick="banUser()">🚫 Ban</button>
+                        <button onclick="unbanUser()">✅ Unban</button>
+                    </div>
+                    <div id="user-list"></div>
+                    
+                    <h3>API Management</h3>
+                    <div class="admin-input-group">
+                        <input type="text" id="api-url-input" placeholder="TG to Number API URL">
+                        <button onclick="updateApi()">🔄 Update API</button>
+                    </div>
+                    
+                    <h3>Lookup APIs</h3>
+                    <div class="admin-input-group">
+                        <input type="text" id="ip-api-input" placeholder="IP Lookup API">
+                        <button onclick="updateIpApi()">🔄 Update</button>
+                    </div>
+                    <div class="admin-input-group">
+                        <input type="text" id="ig-api-input" placeholder="Instagram API">
+                        <button onclick="updateIgApi()">🔄 Update</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.py"></script>
+</body>
+</html>
